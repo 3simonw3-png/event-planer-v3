@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event-Planer V3 – All-in-One Eventplanung</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/modules.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Onboarding Overlay -->
+    <div id="onboarding" class="onboarding-overlay hidden"></div>
+
+    <!-- App Container -->
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">▲</span>
+                    <span class="logo-text">Event<span class="logo-bold">Planer V3</span></span>
+                </div>
+            </div>
+
+            <!-- Level Selector -->
+            <div class="level-selector">
+                <label>Erfahrungslevel</label>
+                <select class="level-select" id="level-select">
+                    <option value="1">Stufe 1 – Einsteiger</option>
+                    <option value="2" selected>Stufe 2 – Fortgeschritten</option>
+                    <option value="3">Stufe 3 – Profi</option>
+                </select>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="sidebar-nav" id="sidebar-nav">
+                <!-- Rendered via JS -->
+            </nav>
+
+            <!-- Footer -->
+            <div class="sidebar-footer" id="sidebar-footer">
+                <div class="event-context-empty">
+                    <p>Kein Event ausgewählt.</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-area">
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="topbar-left">
+                    <h1 id="topbar-title">Meine Events</h1>
+                    <span class="topbar-subtitle" id="topbar-subtitle"></span>
+                </div>
+                <div class="topbar-right">
+                    <div class="topbar-badge" id="topbar-stats">
+                        <span>Event-Planer</span>
+                        <strong>V3</strong>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Screen Container -->
+            <div class="screen-container" id="screen-container">
+                <!-- Module screens rendered here via JS -->
+            </div>
+        </main>
+    </div>
+
+    <!-- App Entry Point -->
+    <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
